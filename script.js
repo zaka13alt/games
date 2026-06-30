@@ -8,11 +8,11 @@
     { name: "EaglerForge", url: "dl://https://raw.githubusercontent.com/Eaglercraft-Archive/injected-eaglerforge/refs/heads/main/processed.html" },
     { name: "EaglercraftX 1.8", url: "dl://https://raw.githubusercontent.com/Eaglercraft1-8/Eaglercraft1-8.github.io/refs/heads/u39/index.html" },
     { name: "BitLife", url: "dl://https://raw.githubusercontent.com/zaka13alt/wg/refs/heads/main/bitlife/index.html" },
-    { name: "Placeholder Game 2", url: "https://example.com/game2" },
-    { name: "Placeholder Game 3", url: "https://example.com/game3" },
-    { name: "Placeholder Game 4", url: "https://example.com/game4" },
-    { name: "Placeholder Game 5", url: "https://example.com/game5" },
-    { name: "Placeholder Game 6", url: "https://example.com/game6" }
+    { name: "2048", url: "dl://https://raw.githubusercontent.com/zaka13alt/wg/refs/heads/main/2048/index.html" },
+    { name: "Cookie Clicker", url: "dl://https://raw.githubusercontent.com/zaka13alt/wg/refs/heads/main/cookie-clicker/index.html" },
+    { name: "Flappy Bird", url: "dl://https://raw.githubusercontent.com/zaka13alt/wg/refs/heads/main/flappy-bird/index.html" },
+    { name: "Moto X3M", url: "dl://https://raw.githubusercontent.com/zaka13alt/wg/refs/heads/main/moto-x3m/index.html" },
+    { name: "More Games will come soon!", url: "https://notyet.c" }
 ];
 
     // 2. Create the UI
