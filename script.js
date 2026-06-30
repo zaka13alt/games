@@ -11,7 +11,7 @@
     { name: "2048", url: "dl://https://raw.githubusercontent.com/zaka13alt/wg/refs/heads/main/2048/index.html" },
     { name: "Cookie Clicker", url: "dl://https://raw.githubusercontent.com/zaka13alt/wg/refs/heads/main/cookie-clicker/index.html" },
     { name: "Flappy Bird", url: "dl://https://raw.githubusercontent.com/zaka13alt/wg/refs/heads/main/flappy-bird/index.html" },
-    { name: "Moto X3M", url: "dl://https://raw.githubusercontent.com/zaka13alt/wg/refs/heads/main/moto-x3m/index.html" },
+    { name: "Moto X3M", url: "dl://https://cdn.jsdelivr.net/gh/zaka13alt/wg@main/flashones/index.html" },
     { name: "More Games will come soon!", url: "https://notyet.c" }
 ];
 
