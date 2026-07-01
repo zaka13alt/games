@@ -12,7 +12,8 @@
     { name: "Cookie Clicker", url: "dl://https://raw.githubusercontent.com/zaka13alt/wg/refs/heads/main/cookie-clicker/index.html" },
     { name: "Flappy Bird", url: "dl://https://raw.githubusercontent.com/zaka13alt/wg/refs/heads/main/flappy-bird/index.html" },
     { name: "Moto X3M", url: "dl://https://cdn.jsdelivr.net/gh/zaka13alt/wg@main/flashones/index.html" },
-    { name: "More Games will come soon!", url: "https://notyet.c" }
+    { name: "now.gg", url: "https://nowgg.ing" }
+     { name: "More Games will come soon!", url: "https://notyet.c" }
 ];
 
     // 2. Create the UI
