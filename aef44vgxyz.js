@@ -5,7 +5,11 @@ const gamesList = [
     { name: "Slope", url: "dl://https://raw.githubusercontent.com/ReznorsRevenge1/slope/refs/heads/main/index.html" },
     { name: "Tunnel Rush", url: "dl://https://raw.githubusercontent.com/zaka13alt/wg/refs/heads/main/tunnel-rush/index.html" },
     { name: "Tetris", url: "dl://https://gist.githubusercontent.com/straker/3c98304f8a6a9174efd8292800891ea1/raw/f22e19c62eac945e098915ac033bb62a92a2c374/tetris.html" },
-    { name: "EaglercraftX", url: "dl://https://raw.githubusercontent.com/Eaglercraft1-8/Eaglercraft1-8.github.io/refs/heads/u39/index.html" },
+    { name: "EaglercraftX 1.9.4", url: "data:text/html;charset=utf-8,%3Chtml%3E%3Cbody%20style%3D%22background-color%3A%23000%3Bcolor%3A%23fff%3Bfont-family%3Asans-serif%3Bdisplay%3Aflex%3Bjustify-content%3Acenter%3Balign-items%3Acenter%3Bheight%3A100vh%3Bmargin%3A0%3B%22%3E%3Ch1%3Enot%20implemented%20yet%3C%2Fh1%3E%3C%2Fbody%3E%3C%2Fhtml%3E" },
+    { name: "EaglercraftX 1.12.2", url: "dl://https://raw.githubusercontent.com/JessePinkman27/eaglercraft-1.12.2/refs/heads/main/offline_download/js/Eaglercraft_1.12_Offline_en_US.html" },
+    { name: "EaglercraftX 1.5.2", url: "https://cdn.esm.sh/gh/daditto2012/eaglercraft-versions@85c8e3d/Minecraft%201.5.2.html" },
+
+     { name: "EaglercraftX 1.8.8", url: "https://cdn.esm.sh/gh/eaglercraft1-8/eaglercraft1-8.github.io@b068453/index.html" },
     { name: "BitLife", url: "dl://https://raw.githubusercontent.com/zaka13alt/wg/refs/heads/main/bitlife/index.html" },
     { name: "2048", url: "dl://https://raw.githubusercontent.com/zaka13alt/wg/refs/heads/main/2048/index.html" },
     { name: "Cookie Clicker", url: "dl://https://raw.githubusercontent.com/zaka13alt/wg/refs/heads/main/cookie-clicker/index.html" },
